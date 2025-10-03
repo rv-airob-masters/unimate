@@ -170,7 +170,7 @@ function App() {
     <div className="app">
       <div className="chat-container">
         <header className="chat-header">
-          <h1>🎓 Ask UNE</h1>
+          <h1>🎓 Ask Uni</h1>
           <p>University Multi-Agent Support System</p>
         </header>
 
@@ -210,7 +210,7 @@ function App() {
           <div className="messages-container">
           {messages.length === 0 && !loading && (
             <div className="welcome-message">
-              <h3>Welcome to Ask UNE! 👋</h3>
+              <h3>Welcome to Ask Uni! 👋</h3>
               <p>I'm here to help you with:</p>
               <ul>
                 <li><strong>Course Advice:</strong> "What courses should I take for data science?"</li>

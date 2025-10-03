@@ -1,10 +1,10 @@
-# Ask UNE - University Multi-Agent Support System
+# Ask Uni - University Multi-Agent Support System
 
 A sophisticated AI-powered university support system that uses multiple specialized agents to provide intelligent assistance to students. Built with React frontend and Django backend, featuring OpenAI's multi-agent architecture with context-aware routing and `gpt-4o-mini` model.
 
 ## 🎯 Overview
 
-Ask UNE is an intelligent university support chatbot that uses a **Router Agent** to analyze queries and conversation context, then routes to specialized AI agents with visual distinction and conversation memory:
+Ask Uni is an intelligent university support chatbot that uses a **Router Agent** to analyze queries and conversation context, then routes to specialized AI agents with visual distinction and conversation memory:
 
 - **📚 Course Advisor**: Helps with course selection, academic planning, and study recommendations
 - **🎭 University Poet**: Creates haiku about campus life and culture
@@ -26,7 +26,7 @@ Ask UNE is an intelligent university support chatbot that uses a **Router Agent*
 ## 🏗️ Architecture
 
 ```
-ask_une/
+ask_uni/
 ├── frontend/          # React + Vite frontend
 │   ├── src/
 │   │   ├── App.jsx    # Main chat interface
@@ -68,7 +68,7 @@ Each agent is visually distinguished with unique icons and colors:
 
 1. **Navigate to backend directory**
    ```bash
-   cd ask_une/uni_agents/backend
+   cd ask_uni/uni_agents/backend
    ```
 
 2. **Create virtual environment**
@@ -104,7 +104,7 @@ Each agent is visually distinguished with unique icons and colors:
 
 1. **Navigate to frontend directory**
    ```bash
-   cd ask_une/frontend
+   cd ask_uni/frontend
    ```
 
 2. **Install dependencies**
@@ -453,7 +453,7 @@ This project is licensed under the MIT License - see the details below.
 ```
 MIT License
 
-Copyright (c) 2024 Ask UNE - University Multi-Agent Support System
+Copyright (c) 2024 Ask Uni - University Multi-Agent Support System
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

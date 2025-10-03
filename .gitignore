@@ -41,7 +41,7 @@ staticfiles/
 venv/
 env/
 ENV/
-une/
+uni/
 env.bak/
 venv.bak/
 .venv/

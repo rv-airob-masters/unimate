@@ -1,4 +1,4 @@
-# Ask UNE Frontend
+# Ask Uni Frontend
 
 A modern React + Vite frontend for the University Multi-Agent Support System.
 
